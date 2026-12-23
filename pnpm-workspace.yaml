@@ -1,3 +1,69 @@
 allowBuilds:
-  core-js: set this to true or false
-  deasync: set this to true or false
+  core-js: true
+  deasync: false
+  fsevents: false
+  husky: false
+  nodejieba: false
+  yorkie: false
+  esbuild: true
+  unrs-resolver: true
+publicHoistPattern:
+- '*svg-baker*'
+overrides:
+  '@babel/runtime@<7.26.10': 7.29.20
+  axios@>=1.7.6 <1.21.0: 1.23.0
+  braces@<3.0.3: 3.0.3
+  cross-spawn@<6.0.6: 6.0.10
+  cross-spawn@<6.0.7: 6.0.10
+  css-what@>=3.0.0 <8.1.0: 8.1.0
+  decode-uri-component@<=0.4.2: 0.5.1
+  dompurify@<3.2.4: 3.5.2
+  dompurify@>=1.0.10 <3.4.0: 3.5.2
+  domutils@>=1.5.0 <=4.0.2: 4.1.2
+  domutils@>=2.8.0 <=4.0.2: 4.1.2
+  form-data@<2.5.4: 2.5.7
+  glob@>=9.0.0 <13.0.7: 14.0.9
+  lodash@<4.17.12: 4.18.1
+  lodash@<4.17.5: 4.18.1
+  lodash@>=3.7.0 <4.17.19: 4.18.1
+  lodash@>=4.0.0 <4.17.21: 4.18.1
+  lodash@>=4.0.0 <=4.17.22: 4.18.1
+  lodash@>=4.7.0 <4.17.11: 4.18.1
+  micromatch@<4.0.8: 4.0.8
+  minimatch@>=11.0.6 <=11.0.9: 11.0.22
+  minimatch@>=7.0.0 <11.0.1: 11.0.22
+  minimatch@>=7.4.0 <=11.0.7: 11.0.22
+  node-notifier@<8.0.1: 8.0.2
+  path-to-regexp@>=2.0.0 <3.3.0: 3.3.0
+  postcss@<7.0.36: 8.5.35
+  postcss@<8.4.31: 8.5.35
+  postcss@<8.5.10: 8.5.35
+  postcss@<=8.5.17: 8.5.35
+  property-expr@<2.0.3: 2.0.6
+  qs@<6.14.1: 6.17.2
+  qs@>=2.2.5 <6.16.0: 6.17.2
+  serialize-javascript@<7.1.3: 7.1.6
+  serialize-javascript@<=7.0.2: 7.1.6
+  serialize-javascript@>=5.0.0 <7.0.5: 7.1.6
+  serve-static@<1.16.0: 1.16.3
+  simple-git@<3.3.0: 4.3.0
+  simple-git@<3.32.0: 4.3.0
+  simple-git@>=3.15.0 <4.0.1: 4.3.0
+  tar@<=7.5.2: 8.1.12
+  tmp@<=0.2.3: 0.2.7
+  tough-cookie@<4.1.3: 4.1.4
+  underscore@>=1.3.2 <1.12.1: 1.13.9
+  uuid@<11.1.1: 11.1.1
+  webpack-dev-middleware@<7.4.6: 7.4.6
+  webpack-dev-server@<=5.2.0: 5.2.7
+  webpack-dev-server@<=5.2.3: 5.2.7
+  websocket-driver@<0.8.0: 0.8.3
+  yargs-parser@>=6.0.0 <13.1.2: 13.1.2
+  script-ext-html-webpack-plugin>html-webpack-plugin: ^5.5.0
+minimumReleaseAgeExclude:
+- axios@1.23.0
+- '@isaacs/nonrecursive-glob-match@1.1.10'
+- html-minifier@5.6.1
+- minimatch@11.0.22
+patchedDependencies:
+  request@2.88.2: patches/request@2.88.2.patch
